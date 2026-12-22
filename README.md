@@ -11,8 +11,8 @@ This repository contains the complete mechanical CAD files, Arduino microcontrol
 
 ## Repository Structure
 * `cad/` – SolidWorks part/assembly files (`.SLDPRT`, `.SLDASM`) and 3D-printable `.STL` files (gripper variants, spur gears, TPU motor enclosure, and Misty II shoulder adapter).
-* `firmware/` – Arduino Nano 33 BLE Sense C++ sketch (`Servo.h`) for PWM control of the finger motor (`Pin D11`) and elbow motor (`Pin D12`) at `9600 baud`.
-* `python/` – Python scripts for serial motor sequencing (`gripper_v2.py`, `run_sequence.py`), A4 Planning Poker QR-card PDF generation (`qr_codes.py`), automated unit tests (`test_qr_recognition.py`), and live Misty II QR tag detection (`misty_camera_qr_detector.py`).
+* `firmware/` – Arduino Nano 33 BLE Sense C++ sketch (`motor_control.ino`) for PWM control of the finger motor (`Pin D11`) and elbow motor (`Pin D12`) at `9600 baud`.
+* `python/` – Python scripts for serial motor sequencing (`motor_control.py`), A4 Planning Poker QR-card PDF generation (`qr_codes.py`), automated unit tests (`test_qr_recognition.py`), and live Misty II QR tag detection (`misty_camera_qr_detector.py`).
 * `docs/` – Printable A4 PDF sheet (`planning_poker_cards.pdf`) containing all 12 Planning Poker cards (`59 mm × 91 mm`, `ERROR_CORRECT_H`).
 
 ## Hardware & Wiring Summary
